@@ -1,0 +1,55 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyGrammarApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/on_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_variant_dark</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_dark</item>
+        
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/on_secondary_dark</item>
+        <item name="colorSecondaryContainer">@color/secondary_variant_dark</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_dark</item>
+        
+        <!-- Background and surface -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorOnBackground">@color/on_background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/on_surface_dark</item>
+        <item name="colorSurfaceVariant">@color/card_dark</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary_variant_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Typography improvements -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.App.HeadlineLarge.Dark</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.App.HeadlineMedium.Dark</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.App.TitleLarge.Dark</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.App.BodyLarge.Dark</item>
+    </style>
+    
+    <!-- Dark theme typography -->
+    <style name="TextAppearance.App.HeadlineLarge.Dark" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/primary_dark</item>
+    </style>
+    
+    <style name="TextAppearance.App.HeadlineMedium.Dark" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/on_surface_dark</item>
+    </style>
+    
+    <style name="TextAppearance.App.TitleLarge.Dark" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/on_surface_dark</item>
+    </style>
+    
+    <style name="TextAppearance.App.BodyLarge.Dark" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/on_surface_dark</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+</resources>
